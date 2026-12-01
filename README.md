@@ -52,7 +52,7 @@ Run `python fleet_demo.py` to launch the isolated fleet and collision demo.
 ## Demo videos
 
 - **Milestone_1_Demo:** https://youtu.be/Yw4JofGSMek
-- **Milestone_2_Demo:** Add your unlisted YouTube link if you recorded this milestone.
+- **Milestone_2_Demo:** - https://youtu.be/w4-banRNemU
 - **Final_Project_Demo:** Replace this text with your unlisted YouTube link before submitting.
 
 ## Credits
